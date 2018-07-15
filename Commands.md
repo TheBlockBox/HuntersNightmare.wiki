@@ -3,7 +3,7 @@ Info: All commands need at least op level two to be executed.
 This command is for the moon phases in Minecraft.  
   
 To get the current moon phase, use the command `/hdmoonphase get <worldid>`.  
-To set the moon phase, use `/hdmoonphase add <value> <worldid> <moon phases to skip>`.  
+To set the moon phase, use `/hdmoonphase add <worldid> <moon phases to skip>`.  
   
 In both examples `<world>` and `<moon phases to skip>` are optional, `<moon phases to skip>` only works for `/hdmoonphase set`.
 ## Transformation
