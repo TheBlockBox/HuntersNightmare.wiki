@@ -1,4 +1,4 @@
-Info: All commands need at least op level two to be executed.
+Info: All commands need at least op level two to be executed except for the Transformation Texture command.
 ## Moon Phases
 This command is for the moon phases in Minecraft.  
   
