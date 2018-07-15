@@ -26,3 +26,11 @@ To remove transformation xp from a player, use the command `/hdtransformationlev
 To get a player's transformation xp, you can use `/hdtransformationlevel remove 0 <player>` or `/hdtransformationlevel add 0 <player>`.  
     
 In both examples `<player>` is optional (when not set, the player executing the command will be affected).  
+
+## Transformation Texture
+This command is used to get and set the player's transformation texture.  
+  
+To get the current texture index, use the command `/hdtransformationtexture get <player>`.  
+To set the current texture index, use the command `/hdtransformationtexture <texture index> <player>`.  
+  
+In both examples `<player>` is optional (when not set, the player executing the command will be affected).  
