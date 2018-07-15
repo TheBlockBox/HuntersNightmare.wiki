@@ -4,6 +4,7 @@
 
 ## Where can I download it?
 You can download it on [Curse](https://minecraft.curseforge.com/projects/hunters-dream).
+We also have posts on [PlanetMinecraft](https://www.planetminecraft.com/mod/hunter-s-dream-mod-hunting-to-the-next-level/) and [Minecraft Forum](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/2910613-hunters-dream-mod-coders-needed) and a [GitHub](https://github.com/TheGamingLord/HuntersDream) (this one here).
 
 ## Does the mod need any other mods?
 Practically you could use it as a standalone mod, but without all the ores (that you need for bullets, guns, tools and for pure silver).
