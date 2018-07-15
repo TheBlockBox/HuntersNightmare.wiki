@@ -1,12 +1,14 @@
 Info: All commands need at least op level two to be executed.
 ## Moon Phases
 This command is for the moon phases in Minecraft.  
+  
 To get the current moon phase, use the command `/hdmoonphase get <worldid>`.  
 To set the moon phase, use `/hdmoonphase add <value> <worldid> <moon phases to skip>`.  
   
 In both examples `<world>` and `<moon phases to skip>` are optional, `<moon phases to skip>` only works for `/hdmoonphase set`.
 ## Transformation
-This command is used to get and set the player's current transformation.  
+This command is used to get and set the player's current transformation. 
+   
 To get the current transformation, use the command `/hdtransformation get <player>`.  
 To set the current transformation, use the command `/hdtransformation transformation <player>`.  
   
@@ -17,6 +19,7 @@ The transformation parameter which you need to set the transformation must be an
 * VAMPIRE: 2
 ## Transformation Level
 This command is used to get and set the player's transformation xp.  
+  
 To set the current transformation xp, use the command `/hdtransformationlevel set value <player>` with `value` being the value to which the xp should be set.  
 To add transformation xp to a player, use the command `/hdtransformationlevel add value <player>`.  
 To remove transformation xp from a player, use the command `/hdtransformationlevel remove value <player>`.
