@@ -13,7 +13,7 @@ To get the current transformation, use the command `/hdtransformation get <playe
 To set the current transformation, use the command `/hdtransformation <transformation> <player>`.  
   
 In both examples `<player>` is optional (when not set, the player executing the command will be affected).  
-The transformation parameter which you need to set the transformation must be an integer. All currently available transformations (although not all working) with their transformation id are:  
+The transformation parameter, which you need to set the transformation must be an integer. All currently available transformations (although not all working) with their transformation id are:  
 * HUMAN: 0
 * WEREWOLF: 1
 * VAMPIRE: 2
