@@ -13,7 +13,9 @@ To get the current transformation, use the command `/hdtransformation get <playe
 To set the current transformation, use the command `/hdtransformation <transformation> <player>`.  
   
 In both examples `<player>` is optional (when not set, the player executing the command will be affected).  
-The transformation parameter, which you need in order to set the transformation, must be an integer. All currently available transformations (although not all working) with their transformation id are listed [here](https://github.com/TheGamingLord/HuntersDream/wiki/All-transformations).
+The transformation parameter, which you need in order to set the transformation, must be an integer.  
+  
+All currently available transformations (although not all working) with their transformation id are listed [here](https://github.com/TheGamingLord/HuntersDream/wiki/All-transformations).
 ## Transformation Level
 This command is used to get and set the player's transformation xp.  
   
