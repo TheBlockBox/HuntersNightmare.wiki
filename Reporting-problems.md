@@ -1,0 +1,3 @@
+## What should I do when there's a problem ingame?
+First, try to update all your mods. If the problem still persists, you should look for the mods causing the problem (do this by either looking at the crash report or removing mods one for one and testing if the crash still happens).  
+When you are sure that Hunter's Dream caused the crash and you are also sure that you have downloaded the newest version from curse,
