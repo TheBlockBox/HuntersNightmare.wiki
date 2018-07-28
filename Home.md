@@ -10,3 +10,5 @@ We also have posts on [PlanetMinecraft](https://www.planetminecraft.com/mod/hunt
 Practically you could use it as a standalone mod, but without all the ores (that you need for bullets, guns, tools and for pure silver).
 To get the ores, download any mod you like that adds these. We would recommend [Thermal Foundation](https://minecraft.curseforge.com/projects/thermal-foundation).
 Also later we'll maybe add tabs in survival. Then you'd also need to install [Mantle](https://minecraft.curseforge.com/projects/mantle).
+## I need help (help for the mod, bugs, problems etc.)
+If you need help, please look [here](https://github.com/TheGamingLord/HuntersDream/wiki/Reporting-problems), [here](https://github.com/TheGamingLord/HuntersDream/wiki/FAQ) and [here](https://github.com/TheGamingLord/HuntersDream/wiki/Further-Help).
