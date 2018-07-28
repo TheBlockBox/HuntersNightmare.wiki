@@ -1,6 +1,6 @@
 # Welcome to the HuntersDream wiki!
 ## What is Hunter's Dream?
-[Look here](https://github.com/TheGamingLord/HuntersDream/blob/master/README.md)
+[Look here](https://github.com/TheGamingLord/HuntersDream/blob/master/README.md). If you want to give new suggestions, vote for new features or just want to talk to us, join our [Discord](https://discord.gg/sMmRwcA).
 
 ## Where can I download it?
 You can download it on [Curse](https://minecraft.curseforge.com/projects/hunters-dream).
