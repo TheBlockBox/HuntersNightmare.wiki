@@ -9,6 +9,6 @@ Here's a list of some often occurring problems:
 ## Questions
 Here's a list of some questions: 
 * Q: Can I help this mod somehow? A: Of course you can! You could give us some [suggestions](https://github.com/TheGamingLord/HuntersDream/wiki/Suggestions), discuss with us or even be a texturer, modeller, coder or translator (more info about the translator role below). If you want to help us, just join our [Discord Server][d].  
-* Q: Can I translate this mod? A: We already have some translators, but if you're language is not *Lolcat, Spanish, French, Arabic, British English, American English, Australian English or German*, you could still help us out! Just join our [Discord Server][d] and ask in #translator-chat.
+* Q: Can I translate this mod? A: We already have some translators, but if you're language is not *Lolcat, Spanish, French, Arabic, British English, American English, Australian English, German or Latin*, you could still help us out! Just join our [Discord Server][d] and ask in #translator-chat.
   
 [d]:https://discordapp.com/invite/sMmRwcA
