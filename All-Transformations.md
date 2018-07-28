@@ -1,4 +1,4 @@
-## All transformations
+## All Transformations
 Info: To get one of these transformations, either read more about them below or use the command `/hdtransformation` (more info [here](https://github.com/TheGamingLord/HuntersDream/wiki/Commands))  
 List of all transformations with IDs (you need these for the `/hdtransformation` command), current progress and info if they supernatural:  
 * HUMAN, ID: 0, normal, _(not implemented)_
