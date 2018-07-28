@@ -1,0 +1,1 @@
+If you need help about the mod but you can't find anything here in the wiki, please join our [Discord Server](https://discordapp.com/invite/sMmRwcA). Just ask your question there, we're all happy when we can help.
