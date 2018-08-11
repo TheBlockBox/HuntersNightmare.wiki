@@ -1,7 +1,10 @@
 ## All Transformations
 Info: To get one of these transformations, either read more about them below or use the command `/hdtransformation` (more info [here](https://github.com/TheGamingLord/HuntersDream/wiki/Commands))  
-List of all transformations with IDs (you need these for the `/hdtransformation` command), current progress and info if they supernatural:  
-* HUMAN, ID: 0, normal, _(not implemented)_
-* WEREWOLF, ID: 1, supernatural, _(WIP)_
-* VAMPIRE, ID: 2, supernatural, _(not implemented)_
-* WITCH, ID: 3, normal, _(not implemented)_
+List of all transformations with their names (you need these for the `/hdtransformation` command), current progress and info if they supernatural:  
+* HUMAN, name: `huntersdream:human`, normal, _(not implemented)_
+* WEREWOLF, name: `huntersdream:werewolf`, supernatural, _(almost done)_
+* VAMPIRE, name: `huntersdream:vampire`, supernatural, _(not implemented)_
+* WITCH, name: `huntersdream:witch`, supernatural, _(not implemented)_
+* CLOCKWORKANDROID, name: `huntersdream:clockworkandroid`, supernatural, _(not implemented)_
+* HUNTER, name: `huntersdream:hunter`, normal, _(not implemented)_
+* HYBRID, name: `huntersdream:hybrid`, supernatural, _(not implemented)_
