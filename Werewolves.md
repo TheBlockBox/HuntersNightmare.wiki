@@ -18,8 +18,10 @@ For now there is one survival way of obtaining Lycanthriopy and one cheat way.
 At the moment in order to obtain lycanthropy you would need to find a village and wait until the full moon. When a villager turns, it'll hit you and you'll become infected. Now you would just need to survive until the next full moon otherwise you lose the infection. As a player werewolf, once you reach to level 1, you'll be able to infect however the chance to infect varies on the level. Like level 1 = 5%. Level 2 =10%. Etc. It goes up in 5 every level.
 
 ## Leveling in Werewolfism
-First when you start out, you'll be level 0. In order to level to level 1 you would need to do abit of ritual magic and for now it's a simple right click. You would need to craft and Werewolf Enchanting Stone: ![](https://i.imgur.com/iaS5kGd.png)
-In order to craft it you would need 4 silver, 1 emerald, 3 quartz blocks and 1 glowstone block: ![](https://i.imgur.com/dFDiZKb.png)
+First when you start out, you'll be level 0. In order to level to level 1 you would need to do abit of ritual magic and for now it's a simple right click. You would need to craft an Werewolf Enchanting Stone: 
+![](https://i.imgur.com/iaS5kGd.png)
+In order to craft it you would need 4 silver, 1 emerald, 3 quartz blocks and 1 glowstone block: 
+![](https://i.imgur.com/dFDiZKb.png)
 Once you have one you need to place it down and then right click it. It should give you the message "You feel a beastly aura... It strengthens your own." and then you become level 1! After that, you need to stay out in the moonlight every full moon and kill as many things as you can (gain 5 xp every minute under the moon. 10 for every kill)
 Levels with their abilities as follows
 Level 1: You gain nightvision, but now have hunger. 5% infection chance
