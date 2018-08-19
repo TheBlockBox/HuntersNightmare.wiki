@@ -6,7 +6,7 @@ A Werewolf or Lycanthrope, Is a result of a curse known as Lycanthropy or Werewo
 The victim of the curse is human by day and night and is an ordinary creature until the full moon. On the full moon they will shape shift into a half man, half wolf looking creature.![](https://i.imgur.com/WcIwwvU.png)
 
 ## Game-play Mechanics
-When you've obtained Lycanthropy, you are infected until the full moon however if you die, you'll loose the infection. If you survived until the next full moon, you will then be put through a 6 stage transformation which will last for 30 seconds. Each stage the transformation gets worse and you'll hear a heart beat getting faster. Should also be noted that during this time you are invincible so you don't have to worry about being killed. When it becomes day however, You pass out and you are also vulnerable.
+When you've obtained Lycanthropy, you are infected until the next full moon however if you die, you'll loose the infection. If you survived until the next full moon, you will then be put through a 6 stage transformation which will last for 30 seconds. Each stage the transformation gets worse and you'll hear a heart beat getting faster. Should also be noted that during this time you are invincible so you don't have to worry about being killed. When it becomes day however, You pass out and you are also vulnerable.
 
 You start out as level 0, for now you only do higher unarmed damage and you have regeneration but you will soon have no control over your werewolf at level 0. 
 
