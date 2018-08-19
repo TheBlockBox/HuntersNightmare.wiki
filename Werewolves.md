@@ -1,5 +1,5 @@
 ## Disclaimer!
-This is the werewolf page so far however will change in the future. All discussion and contents of this page is based off the mod's own lore. It maybe similar to most lore and common knowledge but doesn't mean we haven't changed it slightly to fit out own mod's purpose and/or lore.
+This is the werewolf page so far however will change in the future. All discussion and contents of this page is based off the mod's own lore. It maybe similar to most lore and common knowledge but doesn't mean we haven't changed it slightly to fit our own mod's purpose and/or lore.
 
 ## What is a werewolf?
 A Werewolf or Lycanthrope, Is a result of a curse known as Lycanthropy or Werewolfism.
