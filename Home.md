@@ -4,7 +4,7 @@
 
 ## Where can I download it?
 You can download it on [Curse](https://minecraft.curseforge.com/projects/hunters-dream).
-We also have posts on [PlanetMinecraft](https://www.planetminecraft.com/mod/hunter-s-dream-mod-hunting-to-the-next-level/), a [YouTube Channel](https://www.youtube.com/channel/UC1I0c-jOshuAs34NsdPBCvw) and a [GitHub](https://github.com/TheGamingLord/HuntersDream) (this one here).  
+We also have a post on [PlanetMinecraft](https://www.planetminecraft.com/mod/hunter-s-dream-mod-hunting-to-the-next-level/). We have a [YouTube Channel](https://www.youtube.com/channel/UC1I0c-jOshuAs34NsdPBCvw) and a [GitHub](https://github.com/TheGamingLord/HuntersDream) (this one here).  
 **If you saw that our mod was uploaded anywhere else, please immediately inform us about it and don't trust any download of our mod that hasn't been mentioned here**
 
 ## Does the mod need any other mods?
