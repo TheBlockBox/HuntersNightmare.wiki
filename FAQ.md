@@ -4,7 +4,9 @@
 **Q**uestions  
 Here are some of the most asked questions about this mod, including in-game problems (like bugs).  
 ### Problems
-Here's a list of some often occurring problems:  
+Here's a list of some often occurring problems:
+* Problem: Screen starts to shake violently with MorePlayerModels installed  
+Fix: Go to your MorePlayerModels settings and disable point of view
   
 ## Questions
 Here's a list of some questions: 
