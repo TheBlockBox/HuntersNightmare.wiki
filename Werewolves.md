@@ -14,6 +14,7 @@ You start out as level 0, for now you only do higher unarmed damage and you have
 
 In werewolf form, you are 2.6 (Roughly 3 blocks) however when you sprint you will go onto all fours and you are also then 1.6 (roughly 2 blocks). Your unarmed does 6 hearts of damage and your natural defence is 20.
 You're also unable to have anything in your inventory, or pick up any items. If you do then it will all fly off your body.
+You're also able to hit mobs and gain 1 hunger point.
 
 ## Obtaining Lycanthropy.
 For now there is one survival way of obtaining Lycanthriopy and one cheat way.
