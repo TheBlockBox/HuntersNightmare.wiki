@@ -1,4 +1,4 @@
-# Welcome to the HuntersDream wiki!
+# Welcome to the Hunter's Dream wiki!
 ## What is Hunter's Dream?
 Hunter's Dream Mod is a minecraft modification which adds majority of folklore monsters, magic, dimensions and adds it's own minecraft religion of some sorts! This mod also adds vehicles and weaponary which range from the common crossbow to a SniperRifle! You can also become some of these creatures if hunting monsters isn't your thing and each come with their own leveling system and skill trees. To name a few examples: Werewolves, Vampires, Ghosts, Ghouls, Merfolk, Skinwalkers, Weredogs and Hellhounds (Maybe even become a Demon or Angel ;P)
 
