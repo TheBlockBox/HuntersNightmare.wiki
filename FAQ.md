@@ -7,9 +7,6 @@ Here are some of the most asked questions about this mod, including in-game prob
 Here's a list of some often occurring problems:
 * Problem: Screen starts to shake violently with MorePlayerModels installed  
 Fix: Go to your MorePlayerModels settings and disable point of view  
-* Problem: Hunter's Dream crashes with some mod that adds silver and one line in my crash report says  
-`Caused by: java.lang.RuntimeException: Repair material has already been set`  
-Fix: Currently none, you'll have to wait for the 0.2.1 build.
   
 ## Questions
 Here's a list of some questions: 
