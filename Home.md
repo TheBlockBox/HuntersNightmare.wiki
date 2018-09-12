@@ -4,7 +4,7 @@ Hunter's Dream Mod is a minecraft modification which adds majority of folklore m
 
 In this mod, this also adds an afterlife system. Depending on what you do in the overworld, you'll either respawn in the Overworld or The Divine world or The 2nd Nether. The main idea of this is to make players think about what they're doing and care about dying and think twice on their actions, making the game be more or less like "Everything you do has two outcomes, the intention of the outcome and the consequence".
 
-You could also [Look here](https://github.com/TheGamingLord/HuntersDream/blob/master/README.md). If you want to give new suggestions, vote for new features or just want to talk to us, join our [Discord](https://discord.gg/sMmRwcA).
+You could also [Look here](https://github.com/TheGamingLord/HuntersDream/blob/master/README.md). If you want to give new suggestions, vote for new features or just want to talk to us, join our [Discord](https://discord.gg/qsbMEWB).
 
 ## Where can I download it?
 You can download it on [Curse](https://minecraft.curseforge.com/projects/hunters-dream).
