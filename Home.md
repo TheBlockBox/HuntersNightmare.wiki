@@ -13,6 +13,5 @@ We also have a post on [PlanetMinecraft](https://www.planetminecraft.com/mod/hun
 
 ## Does the mod need any other mods?
 Practically you could use it as a standalone mod, but there will be integrations after the mod is stable and has some value and content towards it.
-Also later we'll maybe add tabs in survival. Then you'd also need to install [Mantle](https://minecraft.curseforge.com/projects/mantle).
 ## I need help (help for the mod, bugs, problems etc.)
 If you need help, please look [here](https://github.com/TheGamingLord/HuntersDream/wiki/Reporting-problems), [here](https://github.com/TheGamingLord/HuntersDream/wiki/FAQ) and [here](https://github.com/TheGamingLord/HuntersDream/wiki/Further-Help).
