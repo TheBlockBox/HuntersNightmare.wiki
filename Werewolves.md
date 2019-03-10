@@ -27,9 +27,8 @@ When you start off, you haven't unlocked any skills. To unlock the skill, you'd 
 * Wilful Transformation - Allows the player to turn into their werewolf form at will. However, they can only be turned for 5 minutes and then have to have a 15-minute break after they turn back whether that be because you optionally opt out of werewolf form or ran out of time.
 
 ## Weaknesses
--Silver, The werewolf is unable to wear/hold silver items without burning.
-In werewolf form, if you punched someone with silver armour on, you'll gain a thorns effect and take damage for every hit. It also deals 4x damage against them
--Forced to transform on the full moon
--Lose all inventory when in werewolf form
--Aconite, also known as wolfsbane, will nauseate and poison the werewolf. It can also be used to craft Aconite Garlands which the werewolf is unable to get close to.
--Mountain Ash, it acts as a barrier to the werewolf
+* Silver, The werewolf is unable to wear/hold silver items without burning. In werewolf form, if you punched someone with silver armour on, you'll gain a thorns effect and take damage for every hit. It also deals 4x damage against them.
+* -Forced to transform on the full moon
+* -Lose all inventory when in werewolf form
+* -Aconite, also known as wolfsbane, will nauseate and poison the werewolf. It can also be used to craft Aconite Garlands which the werewolf is unable to get close to.
+* -Mountain Ash, it acts as a barrier to the werewolf
