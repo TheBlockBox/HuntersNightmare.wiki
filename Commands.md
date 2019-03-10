@@ -31,14 +31,4 @@ This command is used to get and set the player's transformation texture.
 To get the current texture index, use the command `/hdtransformationtexture get [player]`.  
 To set the current texture index, use the command `/hdtransformationtexture <texture index> [player]`.  
   
-In both examples `[player]` is optional (when not set, the player executing the command will be affected).  
-
-## Ritual  
-*For version 0.2.1 and above*  
-This command is used to add or remove a ritual or remove all rituals from a player.  
-
-To add a ritual to a player, use the command `/hdritual add <player> <ritual>`  
-To remove a ritual from a player, use the command `/hdritual remove <player> <ritual>`  
-To remove all rituals from a player, use the command `/hdritual clear <player>`  
-
-We currently have no list of rituals, but you can get their names by clicking the `TAB` button while writing the command
+In both examples `[player]` is optional (when not set, the player executing the command will be affected).
