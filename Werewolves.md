@@ -1,43 +1,35 @@
 ## Disclaimer!
-This is the werewolf page so far however will change in the future. All discussion and contents of this page is based off the mod's own lore. It maybe similar to most lore and common knowledge but doesn't mean we haven't changed it slightly to fit our own mod's purpose and/or lore.
+This is the werewolf page so far however will change in the future. All discussion and contents of this page is based off the mod's own lore. It may be similar to most lore and common knowledge but doesn't mean we haven't changed it slightly to fit our own mod's purpose and/or lore.
 
 ## What is a werewolf?
 A Werewolf or Lycanthrope, Is a result of a curse known as Lycanthropy or Werewolfism.
-The victim of the curse is human by day and night and is an ordinary creature until the full moon. On the full moon they will shape shift into a half man, half wolf looking creature.
-
-![](https://i.imgur.com/WcIwwvU.png)
+The victim of the curse is human by day and night and is an ordinary creature until the full moon. On the full moon, they will shapeshift into a half man, half wolf looking creature.
 
 ## Game-play Mechanics
-When you've obtained Lycanthropy, you are infected until the next full moon however if you die, you'll loose the infection. If you survived until the next full moon, you will then be put through a 6 stage transformation which will last for 30 seconds. Each stage the transformation gets worse and you'll hear a heart beat getting faster. Should also be noted that during this time you are invincible so you don't have to worry about being killed. When it becomes day however, You pass out and you are also vulnerable.
+When you've obtained Lycanthropy, you are infected until the next full moon. On the next full moon, you will then be put through a 6 stage transformation which will last for 30 seconds. Each stage the transformation gets worse and you'll hear a heartbeat getting faster. Should also be noted that during this time you are invincible so you don't have to worry about being killed. When it becomes day however, You pass out and you are also vulnerable.
 
-You start out as level 0, for now you only do higher unarmed damage and you have regeneration but you will soon have no control over your werewolf at level 0. 
+Most transformations will have skills. These skills are brought using the normal Minecraft EXP that you've gained from normal means or any other and some can be levelled up. The Werewolf is no exception to this, You'll start out with no skills unlocked, however.
 
-In werewolf form, you are 2.6 (Roughly 3 blocks) however when you sprint you will go onto all fours and you are also then 1.6 (roughly 2 blocks). Your unarmed does 6 hearts of damage and your natural defence is 20.
-You're also unable to have anything in your inventory, or pick up any items. If you do then it will all fly off your body.
-You're also able to hit mobs and gain 1 hunger point.
+In werewolf form, you are about 2 blocks high but, even though the size isn't big, you start off with unarmed damage of 6 points (3 full hearts).
+You're also unable to have anything in your inventory or pick up any items and if you do, they'll drop off.
 
 ## Obtaining Lycanthropy.
-For now there is one survival way of obtaining Lycanthriopy and one cheat way.
-At the moment in order to obtain lycanthropy you would need to find a village and wait until the full moon. When a villager turns, it'll hit you and you'll become infected. Now you would just need to survive until the next full moon otherwise you lose the infection. As a player werewolf, once you reach to level 1, you'll be able to infect however the chance to infect varies on the level. Like level 1 = 5%. Level 2 =10%. Etc. It goes up in 5 every level.
+Currently only able to get Lycanthropy with commands
 
-## Leveling in Werewolfism
-First when you start out, you'll be level 0. In order to level to level 1 you would need to do abit of ritual magic and for now it's a simple right click. You would need to craft an Werewolf Enchanting Stone: 
+## Gaining skills in Lycanthropy
+When you start off, you haven't unlocked any skills. To unlock the skill, you'd need to go into the skills tab in the survival inventory and then you'll be met with a GUI with tab-like icons which will state the type of skill and how much it costs to buy/upgrade. It'll use up the vanilla Minecraft EXP. To use a skill, You need to right click the icon on the side of your Hotbar and then a skill bar will appear below the Hotbar, You then scroll to the skill you want and right click again and it'll show what you have selected on the side of the Hotbar instead of the icon and all you have to do is right click with an empty hand. The current skills are as follows:
 
-![](https://i.imgur.com/iaS5kGd.png)
-
-In order to craft it you would need 4 silver, 1 emerald, 3 quartz blocks and 1 glowstone block: 
-
-![](https://i.imgur.com/dFDiZKb.png)
-
-Once you have one you need to place it down and then right click it. It should give you the message "You feel a beastly aura... It strengthens your own." and then you become level 1! After that, you need to stay out in the moonlight every full moon and kill as many things as you can (gain 5 xp every minute under the moon. 10 for every kill)
-Levels with their abilities as follows
-* Level 1: You gain nightvision, but now have hunger. 5% infection chance
-* Level 2: 10% infection chance
-* Level 3: Gain Jump and Speed, 15% infection chance
-* Level 4: 20% infection chance
-* Level 5: Regeneration, 25% infection chance
-* Level 7: 35% infection chance
+-Bite - Used to infect or to grant wither to undead mobs while dealing damage
+-Unarmed - Increases the unarmed damage of the werewolf
+-Natural Armour - Increases the Natural Armour of the werewolf
+-Jump - Increases the werewolf's Jump height
+-Speed - Increases the werewolf's speed
+-Wilful Transformation - Allows the player to turn into their werewolf form at will. However, they can only be turned for 5 minutes and then have to have a 15-minute break after they turn back whether that be because you optionally opt out of werewolf form or ran out of time.
 
 ## Weaknesses
-Currently the only Weakness the werewolf has is silver. The werewolf is unable to wear/hold silver items without burning.
-In werewolf form, if you punched someone with silver armour on, you'll gain a thorns effect and take damage for every hit.
+-Silver, The werewolf is unable to wear/hold silver items without burning.
+In werewolf form, if you punched someone with silver armour on, you'll gain a thorns effect and take damage for every hit. It also deals 4x damage against them
+-Forced to transform on the full moon
+-Lose all inventory when in werewolf form
+-Aconite, also known as wolfsbane, will nauseate and poison the werewolf. It can also be used to craft Aconite Garlands which the werewolf is unable to get close to.
+-Mountain Ash, it acts as a barrier to the werewolf
