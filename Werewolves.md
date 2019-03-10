@@ -19,12 +19,12 @@ Currently only able to get Lycanthropy with commands
 ## Gaining skills in Lycanthropy
 When you start off, you haven't unlocked any skills. To unlock the skill, you'd need to go into the skills tab in the survival inventory and then you'll be met with a GUI with tab-like icons which will state the type of skill and how much it costs to buy/upgrade. It'll use up the vanilla Minecraft EXP. To use a skill, You need to right click the icon on the side of your Hotbar and then a skill bar will appear below the Hotbar, You then scroll to the skill you want and right click again and it'll show what you have selected on the side of the Hotbar instead of the icon and all you have to do is right click with an empty hand. The current skills are as follows:
 
--Bite - Used to infect or to grant wither to undead mobs while dealing damage
--Unarmed - Increases the unarmed damage of the werewolf
--Natural Armour - Increases the Natural Armour of the werewolf
--Jump - Increases the werewolf's Jump height
--Speed - Increases the werewolf's speed
--Wilful Transformation - Allows the player to turn into their werewolf form at will. However, they can only be turned for 5 minutes and then have to have a 15-minute break after they turn back whether that be because you optionally opt out of werewolf form or ran out of time.
+* Bite - Used to infect or to grant wither to undead mobs while dealing damage
+* Unarmed - Increases the unarmed damage of the werewolf
+* Natural Armour - Increases the Natural Armour of the werewolf
+* Jump - Increases the werewolf's Jump height
+* Speed - Increases the werewolf's speed
+* Wilful Transformation - Allows the player to turn into their werewolf form at will. However, they can only be turned for 5 minutes and then have to have a 15-minute break after they turn back whether that be because you optionally opt out of werewolf form or ran out of time.
 
 ## Weaknesses
 -Silver, The werewolf is unable to wear/hold silver items without burning.
