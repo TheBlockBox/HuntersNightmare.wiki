@@ -1,5 +1,5 @@
 ## Disclaimer!
-This is the werewolf page so far however will change in the future. All discussion and contents of this page is based off the mod's own lore. It may be similar to most lore and common knowledge but doesn't mean we haven't changed it slightly to fit our own mod's purpose and/or lore.
+This is the werewolf page so far however will change in the future. All discussion and contents of this page are based off the mod's own lore. It may be similar to most lore and common knowledge but doesn't mean we haven't changed it slightly to fit our own mod's purpose and/or lore.
 
 ## What is a werewolf?
 A Werewolf or Lycanthrope, Is a result of a curse known as Lycanthropy or Werewolfism.
@@ -31,3 +31,6 @@ There will be more skills to come to the future and some will be changed.
 * -Forced to transform on the full moon
 * -Lose all inventory when in werewolf form
 * -Wolfsbane will nauseate and poison and/or wither the werewolf. It can also be used to craft Wolfsbane Garlands which the werewolf is unable to get close to and Wolfsbane Petals which effect the werewolf accordingly depending on if they're transformed or not.
+
+## Curing Lycanthropy
+When you're infected but haven't turned, you can easily purge the curse by creating Herbal Wolfsbane Water, which is crafted with a water bottle or any potion bottle with two wolfsbane flowers of any kind, however, it will only poison you if you've already turned and become a werewolf. For that, you need a stronger version. If you've already turned, you're going to need to make a Wolfsbane Potion which is crafted using a golden apple, wolfsbane, magma cream and water bottle or potion bottle of any kind.
