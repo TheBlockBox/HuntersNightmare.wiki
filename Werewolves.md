@@ -27,10 +27,13 @@ When you start off, you haven't unlocked any skills or skills tab. To unlock the
 There will be more skills to come to the future and some will be changed.
 
 ## Weaknesses
-* Silver, The werewolf is unable to wear/hold silver items without burning. In werewolf form, if you punched someone with silver armour on, you'll gain a thorns effect and take damage for every hit. It also deals 4x damage against them.
+* [Silver](https://github.com/TheGamingLord/HuntersDream/wiki/World-Generation), The werewolf is unable to wear/hold silver items without burning. In werewolf form, if you punched someone with silver armour on, you'll gain a thorns effect and take damage for every hit. It also deals 4x damage against them.
 * -Forced to transform on the full moon
 * -Lose all inventory when in werewolf form
 * -Wolfsbane will nauseate and poison and/or wither the werewolf. It can also be used to craft Wolfsbane Garlands which the werewolf is unable to get close to and Wolfsbane Petals which effect the werewolf accordingly depending on if they're transformed or not.
 
 ## Curing Lycanthropy
 When you're infected but haven't turned, you can easily purge the curse by creating Herbal Wolfsbane Water, which is crafted with a water bottle or any potion bottle with two wolfsbane flowers of any kind, however, it will only poison you if you've already turned and become a werewolf. For that, you need a stronger version. If you've already turned, you're going to need to make a Wolfsbane Potion which is crafted using a golden apple, wolfsbane, magma cream and water bottle or potion bottle of any kind.
+
+## Mob
+Werewolf Mobs will spawn in forests during the full moon and also found in [Werewolf Cabins](https://github.com/TheGamingLord/HuntersDream/wiki/World-Generation). They have 20 health but have the resistance of diamond armour and deal the damage of a diamond sword. They turn back into villagers when it's no longer a full moon.
