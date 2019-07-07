@@ -11,7 +11,7 @@ Fix: Go to your MorePlayerModels settings and disable point of view
 ## Questions
 Here's a list of some questions: 
 * Q: Can I help this mod somehow? A: Of course you can! You could give us some [suggestions](https://github.com/TheGamingLord/HuntersDream/wiki/Suggestions), discuss with us or even be a texturer, modeller, coder or translator (more info about the translator role below). If you want to help us, just join our [Discord Server][d].  
-* Q: Can I translate this mod? A: We already have some translators, but if you're language is not *British English, American English, Swedish, German or Latin*, you could still help us out! Just join our [Discord Server][d] and ask in #translators.
+* Q: Can I translate this mod? A: We already have some translators, but if you're language is not *British English, American English, Swedish or German*, you could still help us out! Just join our [Discord Server][d] and ask in #translators.
 * Q: For which Minecraft versions is the mod available? A: Currently only 1.12.2
 * Q: Is this mod for forge? A: Yes, only for forge
   
