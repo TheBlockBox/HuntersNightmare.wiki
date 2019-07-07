@@ -1,4 +1,4 @@
-Info: All commands need at least op level two to be executed except for the Transformation Texture command.
+Info: All commands except for the Transformation Texture command need at least op level two to be executed.
 ## Moon Phases
 This command is for the moon phases in Minecraft.  
   
@@ -20,8 +20,11 @@ This command is used to get and change the player's skills.
   
 To add a skill to a player, use the command `/hdskill add <player> <skill>`.  
 To remove a skill from a player, use the command `/hdskill remove <player> <skill>`.  
-To remove all skills from a player, use the command `/hdskill <player> clear`.  
-To get a player's transformation skills, you can use `/hdskill <player> list`.  
+To remove all skills from a player, use the command `/hdskill clear [player]`.  
+To get a player's transformation skills, you can use `/hdskill list [player]`.  
+
+In both examples `[player]` is optional (when not set, the player executing the command will be affected), while `<player>` is mandatory.  
+The skill parameter, which you need in order to add or remove a skill, must be a valid registry name of an existing skill.
 
 ## Transformation Texture
 This command is used to get and set the player's transformation texture.  
