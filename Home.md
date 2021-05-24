@@ -1,4 +1,6 @@
 # Welcome to the Hunter's Dream wiki!
+_Disclaimer: Due to the ongoing port, parts of this wiki might not be up-to-date anymore._
+
 ## What is Hunter's Dream?
 Hunter's Dream is a Minecraft Modification (Mod) which aims to add hunting into the game, more specifically, but not limited to, supernatural hunting. This mod, however, takes the word and meaning of a curse far more seriously, so be careful.
 
